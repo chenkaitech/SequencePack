@@ -7,4 +7,4 @@ Product website, support and privacy for SequencePack, an on-device iOS/iPadOS f
 - Support: https://chenkaitech.github.io/SequencePack/support.html
 - Support email: freesysck@outlook.com
 
-The static site is served from the root of `main` by GitHub Pages and uses no dependencies, advertising, cookies, or analytics. Product images are real simulator captures. The App Store release is in preparation.
+The static site is served from the root of `main` by GitHub Pages and uses no dependencies, advertising, cookies, or analytics. Product images and the preview come from the iOS simulator. The support page covers file selection, saved packs, verified exports and purchases. The App Store release is in preparation.
